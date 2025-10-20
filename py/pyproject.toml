@@ -1,0 +1,13 @@
+[project]
+name = "hvx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.12.9"
+dependencies = [
+    "aiohttp",
+    "duckdb",
+    "torch>=2.10.0.dev20251018",
+    "torch-hd",
+    "torchvision>=0.25.0.dev20251019",
+]
